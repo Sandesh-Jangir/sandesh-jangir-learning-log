@@ -5,7 +5,7 @@ import { Post } from "@/pages/Post";
 
 export default function App() {
   return (
-    <BrowserRouter basename="/">
+    <BrowserRouter basename="/sandesh-jangir-learning-log/">
       <Routes>
         <Route path="/" element={<Layout />}>
           <Route index element={<Home />} />

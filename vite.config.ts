@@ -21,7 +21,7 @@ const markdownPlugin: Plugin = {
 // Replace "my-learning-blog" with your actual repository name.
 export default defineConfig({
   plugins: [react(), markdownPlugin],
-  base: '/',
+  base: '/sandesh-jangir-learning-log/',
   resolve: {
     alias: {
       "@": path.resolve(import.meta.dirname, "./src"),
